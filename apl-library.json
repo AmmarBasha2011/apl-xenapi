@@ -2,7 +2,7 @@
   "name": "xenapi",
   "package": "XenAPI",
   "version": "1.0.0",
-  "title": "مكتبة xenapi — مكتبة XenAPI للغة APL للغة APL",
+  "title": "مكتبة xenapi للغة APL",
   "description": "مكتبة XenAPI للغة APL. كلمات عربية للغة APL تلف حزمة XenAPI.",
   "entry": "xenapi_funcs.py",
   "license": "PSF-2.0",
