@@ -1,20 +1,20 @@
 {
-  "name": "xenapi",
-  "package": "XenAPI",
-  "version": "1.0.0",
-  "title": "مكتبة xenapi للغة APL",
-  "description": "مكتبة XenAPI للغة APL. كلمات عربية للغة APL تلف حزمة XenAPI.",
-  "entry": "xenapi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "XenAPI"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "xenapi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-xenapi"
+ "name": "xenapi",
+ "package": "XenAPI",
+ "version": "1.0.0",
+ "title": "مكتبة xenapi للغة APL",
+ "description": "الاتصال بخوادم XenServer وإدارتها بأسماء عربية: الجلسات والأجهزة.",
+ "entry": "xenapi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "XenAPI"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "xenapi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-xenapi"
 }
